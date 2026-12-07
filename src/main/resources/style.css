@@ -1,0 +1,218 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-background-color: #f1f5f9;
+}
+
+.label {
+    -fx-text-fill: #334155;
+}
+
+/* En-tete */
+
+.header {
+    -fx-background-color: #0f172a;
+    -fx-padding: 22px 30px;
+}
+
+.logo {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+}
+
+.subtitle {
+    -fx-font-size: 13px;
+    -fx-text-fill: #94a3b8;
+}
+
+.header-badge {
+    -fx-background-color: #334155;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 16px;
+    -fx-text-fill: white;
+}
+
+/* Titres */
+
+.page-title {
+    -fx-font-size: 27px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+
+.muted {
+    -fx-text-fill: #64748b;
+    -fx-font-size: 12px;
+}
+
+/* Cartes */
+
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 12px;
+    -fx-padding: 20px;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 12px;
+    -fx-effect: dropshadow(
+        gaussian, rgba(15,23,42,0.06),
+        12, 0, 0, 3
+    );
+}
+
+.card-title {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+
+.stat-title {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #64748b;
+}
+
+.stat-value {
+    -fx-font-size: 23px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2563eb;
+}
+
+/* Itineraire */
+
+.site-circle {
+    -fx-background-color: #dbeafe;
+    -fx-background-radius: 50px;
+    -fx-min-width: 44px;
+    -fx-min-height: 44px;
+    -fx-alignment: center;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2563eb;
+}
+
+.site-name {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+
+.route-arrow {
+    -fx-text-fill: #94a3b8;
+    -fx-font-size: 18px;
+}
+
+/* Suivi des etats */
+
+.step {
+    -fx-padding: 12px 20px;
+    -fx-background-radius: 8px;
+    -fx-font-weight: bold;
+}
+
+.step-active {
+    -fx-background-color: #dcfce7;
+    -fx-text-fill: #15803d;
+}
+
+.step-inactive {
+    -fx-background-color: #f1f5f9;
+    -fx-text-fill: #94a3b8;
+}
+
+/* Boutons */
+
+.button {
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+    -fx-padding: 12px 18px;
+    -fx-background-radius: 8px;
+}
+
+.primary-button {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+}
+
+.primary-button:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.success-button {
+    -fx-background-color: #16a34a;
+    -fx-text-fill: white;
+}
+
+.success-button:hover {
+    -fx-background-color: #15803d;
+}
+
+.secondary-button {
+    -fx-background-color: #e2e8f0;
+    -fx-text-fill: #334155;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #cbd5e1;
+}
+
+/* Formulaires */
+
+.combo-box {
+    -fx-background-color: #f8fafc;
+    -fx-background-radius: 7px;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 7px;
+    -fx-padding: 5px;
+}
+
+.check-box {
+    -fx-text-fill: #334155;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #2563eb;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+/* Journal */
+
+.text-area {
+    -fx-font-family: "Consolas";
+    -fx-font-size: 12px;
+    -fx-background-radius: 8px;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8px;
+}
+
+.text-area .content {
+    -fx-background-color: #f8fafc;
+}
+
+.success-message {
+    -fx-background-color: #dcfce7;
+    -fx-text-fill: #15803d;
+    -fx-padding: 10px;
+    -fx-background-radius: 6px;
+}
+
+.error-message {
+    -fx-background-color: #fee2e2;
+    -fx-text-fill: #b91c1c;
+    -fx-padding: 10px;
+    -fx-background-radius: 6px;
+}
+
+/* Scroll */
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: #f1f5f9;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: #f1f5f9;
+}
