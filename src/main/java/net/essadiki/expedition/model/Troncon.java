@@ -50,5 +50,4 @@ public class Troncon {
     public double getDistance() {
         return distance;
     }
-
 }

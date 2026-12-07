@@ -1,6 +1,7 @@
 package net.essadiki.expedition.model;
 
 import net.essadiki.expedition.state.*;
+import net.essadiki.expedition.observer.Observateur;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -14,6 +15,9 @@ public class Expedition {
             new ArrayList<>();
 
     private EtatExpedition etat;
+
+    private final List<Observateur> observateurs =
+            new ArrayList<>();
 
     public Expedition(Colis colis) {
         this.colis = Objects.requireNonNull(colis);
@@ -113,6 +117,37 @@ public class Expedition {
         }
 
         this.etat = nouvelEtat;
+
+        notifierObservateurs();
+    }
+
+    // Pattern Observer
+
+    public void abonner(Observateur o) {
+
+        Objects.requireNonNull(o);
+
+        if (!observateurs.contains(o)) {
+            observateurs.add(o);
+        }
+    }
+
+    public void desabonner(Observateur o) {
+        observateurs.remove(o);
+    }
+
+    private void notifierObservateurs() {
+
+        for (Observateur o : List.copyOf(observateurs)) {
+            try {
+                o.actualiser(this);
+            } catch (RuntimeException ex) {
+                System.err.println(
+                        "Erreur de notification : "
+                                + ex.getMessage()
+                );
+            }
+        }
     }
 
     public EtatExpedition getEtat() {
